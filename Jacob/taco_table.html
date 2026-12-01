@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/taco_table.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <title>The Taco Table</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a id="header-logo" href="index.html">
+                <img src="images/logo.png" alt="Logo">
+            </a>
+            <div>
+                <a href="index.html">
+                    Home
+                    <img src="images/bomb.gif" alt="Preview" class="hover-image">
+                </a>
+                <a href="turbo_taco.html">
+                    El Turbo Taco
+                <img src="images/bomb.gif" alt="Preview" class="hover-image">    
+                </a>
+                <a href="taco_table.html">
+                    The Taco Table
+                <img src="images/bomb.gif" alt="Preview" class="hover-image">
+                </a>
+            </div>
+        </nav>
+    </header>
+    <section class="hero">
+        <h1>The Taco Table</h1>
+        <h2>Welcome to The Taco Table, where sizzling meats, warm tortillas, and mouthwatering flavors come together in every bite! From juicy birria tacos loaded with melted cheese to fresh, zesty fish tacos and flavorful street tacos, there's something to satisfy every craving. Come hungry, grab a taco, and experience a fiesta of flavors!</h2>
+        <img src="images/taco_table.jpg" alt="The Taco Table Food Truck">
+    </section>
+    <section class="reviews">
+        <div id="review_1">
+            <h1>"The birria tacos were incredible! The meat was tender, the cheese was perfectly melted, and every bite was packed with flavor.”</h1>
+            <div class="name_photo">
+                <img src="images/anonymous_icon.png" alt="anonymous icon">
+                <h1>-Person 1</h1>
+            </div>
+        </div>
+        <div id="review_2">
+            <h1>"Fresh ingredients, amazing flavors, and super friendly service! The street tacos were some of the best I've ever had. Highly recommend!"</h1>
+            <div class="name_photo">
+                <img src="images/anonymous_icon.png" alt="anonymous icon">
+                <h1>-Person 2</h1>
+            </div>
+        </div>
+        <div id="review_3">
+            <h1>"The colorful truck caught my eye, but the food stole my heart! The fish tacos were fresh, crispy, and absolutely delicious. Can't wait to try the rest of the menu!"</h1>
+            <div class="name_photo">
+                <img src="images/anonymous_icon.png" alt="anonymous icon">
+                <h1>-Person 3</h1>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div id="footer_logo">
+            <a>
+                <img src="images/logo.png" href="index.html" alt="logo">
+            </a>
+        </div>
+        <div id="footer_links">
+            <a href="index.html">Home</a>
+            <a href="turbo_taco.html">The Turbo Taco</a>
+            <a href="taco_table.html">The Taco Table</a>
+        </div>
+        <div id="footer_icons">
+            <a href="https://instagram.com" target="_blank" id="instagram">
+                <img src="images/instagram.png">
+            </a>
+            <a href="https://facebook.com" target="_blank" id="facebook">
+                <img src="images/facebook.png">
+            </a>
+            <a href="https://x.com" target="_blank" id="twitter">
+                <img src="images/twitter.png">
+            </a>
+        </div>
+    </footer>
+</body>
+</html>
+<script>
+  document.querySelectorAll('header nav div a').forEach(link => {
+    const gif = link.querySelector('.hover-image');
+    if (gif) {
+      const gifSrc = gif.getAttribute('src');
+      link.addEventListener('mouseenter', () => {
+        gif.src = ''; // Clears the current animation state
+        gif.src = gifSrc; // Reloads from frame 1
+      });
+    }
+  });
+</script>

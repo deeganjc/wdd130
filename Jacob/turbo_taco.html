@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Turbo Taco</title>
+    <link rel="stylesheet" href="styles/turbo_taco.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+<body>
+    <header>
+        <nav>
+            <a id="header-logo" href="index.html">
+                <img src="images/logo.png" alt="Logo">
+            </a>
+            <div>
+                <a href="index.html">
+                    Home
+                    <img src="images/bomb.gif" alt="Preview" class="hover-image">
+                </a>
+                <a href="turbo_taco.html">
+                    El Turbo Taco
+                <img src="images/bomb.gif" alt="Preview" class="hover-image">    
+                </a>
+                <a href="taco_table.html">
+                    The Taco Table
+                <img src="images/bomb.gif" alt="Preview" class="hover-image">
+                </a>
+            </div>
+        </nav>
+    </header>
+    <section class="hero">
+        <h1>El Turbo Taco</h1>
+        <h2>Welcome to <strong>El Turbo Taco</strong>, where bold flavors meet fresh ingredients! From sizzling street tacos to mouthwatering Mexican favorites, we're serving up delicious food in a fun, welcoming atmosphere. Stop by and fuel your taco cravings!</h2>
+        <img src="images/turbo_taco.jpg" alt="El Turbo Taco Restaurant">
+    </section>
+    <section class="reviews">
+        <div id="review_1">
+            <h1>"Best street tacos in town! The homemade salsa was incredible, and everything tasted authentic. Can't wait for my next visit!"</h1>
+            <div class="name_photo">
+                <img src="images/anonymous_man_1.jpg" alt="man smiling">
+                <h1>-Jeff</h1>
+            </div>
+        </div>
+        <div id="review_2">
+            <h1>"Fresh, flavorful, and absolutely delicious! The atmosphere was welcoming, and the food came out hot and fast. Highly recommend!"</h1>
+            <div class="name_photo">
+                <img src="images/anonymous_icon.png" alt="anonymous icon">
+                <h1>-Anonymous</h1>
+            </div>
+        </div>
+        <div id="review_3">
+            <h1>"Amazing tacos, generous portions, and super friendly staff! The carne asada tacos were packed with flavor. Definitely coming back!"</h1>
+            <div class="name_photo">
+                <img src="images/anonymous_woman_1.jpg" alt="woman smiling">
+                <h1>-Cindy</h1>
+            </div>
+        </div>
+    </section>
+    <section class="submit_review">
+        <h1>Submit a Review!</h1>
+        <form>
+            <div class="form-field">
+                <input type="text" name="name" placeholder="Name" required>
+                <input type="email" name="email" placeholder="Email" required>
+            </div>
+            <textarea name="opinion" placeholder="Leave your review here!" required></textarea>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+    <footer>
+        <div id="footer_logo">
+            <a>
+                <img src="images/logo.png" href="index.html" alt="logo">
+            </a>
+        </div>
+        <div id="footer_links">
+            <a href="index.html">Home</a>
+            <a href="turbo_taco.html">The Turbo Taco</a>
+            <a href="taco_table.html">The Taco Table</a>
+        </div>
+        <div id="footer_icons">
+            <a href="https://instagram.com" target="_blank" id="instagram">
+                <img src="images/instagram.png">
+            </a>
+            <a href="https://facebook.com" target="_blank" id="facebook">
+                <img src="images/facebook.png">
+            </a>
+            <a href="https://x.com" target="_blank" id="twitter">
+                <img src="images/twitter.png">
+            </a>
+        </div>
+    </footer>
+</body>
+</html>
+<script>
+  document.querySelectorAll('header nav div a').forEach(link => {
+    const gif = link.querySelector('.hover-image');
+    if (gif) {
+      const gifSrc = gif.getAttribute('src');
+      link.addEventListener('mouseenter', () => {
+        gif.src = ''; // Clears the current animation state
+        gif.src = gifSrc; // Reloads from frame 1
+      });
+    }
+  });
+</script>
