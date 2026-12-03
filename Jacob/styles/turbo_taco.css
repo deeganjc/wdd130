@@ -94,8 +94,8 @@ header nav div a:hover .hover-image{
     flex-direction: row;
     width: auto;
     justify-content: space-around;
+    color:rgba(255, 213, 0, 0.76);
 }
-
 .name_photo{
     display: flex;
     align-items: flex-end;
@@ -107,6 +107,7 @@ header nav div a:hover .hover-image{
 .name_photo h1{
     width: auto;
     margin: 0;
+    color: white;
 }
 .name_photo img{
     margin: 0 auto 0 30%;
@@ -115,11 +116,14 @@ header nav div a:hover .hover-image{
     flex-shrink: 0;
     object-fit: cover;
     border-radius: 50%;
+    border: 1px solid white;
+    background-color: white;
 }
 #review_1{
     max-width: 30%;
     border: 5px solid black;
     border-radius: 25px;
+    background-color:#983d00;
 }
 #review_1 h1, #review_2 h1, #review_3 h1{
     width: fit-content;
@@ -132,11 +136,13 @@ header nav div a:hover .hover-image{
     max-width: 30%;
     border: 5px solid black;
     border-radius: 25px;
+    background-color:#983d00;
 }
 #review_3{
     max-width: 30%;
     border: 5px solid black;
     border-radius: 25px;
+    background-color:#983d00;
 }
 .submit_review{
     max-width: 60%;
@@ -164,12 +170,16 @@ header nav div a:hover .hover-image{
 .form-field input{
     height: 30px;
     font-family: "poetica-std", sans-serif;
+    border: 2px solid black;
+    box-shadow: 2px 2px 3px 2px;
 }
 .submit_review form textarea{
     height: 80px;
     font-family: "poetica-std", sans-serif;
     font-size: 1em;
     margin-right: 80px;
+    border: 2px solid black;
+    box-shadow: 2px 2px 3px 2px;
 }
 .submit_review form button{
     grid-column: 1/3;
