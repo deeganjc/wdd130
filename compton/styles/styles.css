@@ -1,0 +1,276 @@
+/* #FFFAF2, #17212B, #D86645, #7D9A86 */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+body{
+    background-color: #FFFAF2;
+}
+#temp{
+    background-color: #D86645;
+    padding: 20px;
+    margin: 200px 0px;
+    text-align: center;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: x-large;
+}
+nav{
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    font-family: "Space Grotesk", sans-serif;
+    font-size: xx-large;
+    
+}
+header{
+    background-color: #7D9A86;
+}
+#homelink{
+    grid-column: 5/6;
+    margin-top: -80px;
+}
+#aboutlink{
+    grid-column: 7/8;
+    margin-top: -80px;
+}
+#recipelink{
+    grid-column: 9/10;
+    margin-top: -80px;
+}
+p{
+    font-family: "Inter", sans-serif;
+    font-size: x-large;
+}
+h1{
+    font-family: "Space Grotesk", sans-serif;
+}
+#aboutme{
+    font-size: 600%;
+    display: block;
+    justify-self: center;
+    padding: 5%;
+    color: #17212B;
+}
+#descript{
+    background-color: #D86645;
+    padding: 40px;
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+}
+#deegan{
+    border-radius: 50%;
+    border: solid 10px #17212B;
+    grid-column: 2/3;
+}
+#aboutdescript{
+    display: block;
+    justify-self: center;
+    grid-column:  5/9;
+    font-size: x-large;
+    margin-top: 200px;
+    background-color: #7D9A86;
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px;
+    height: 280px;
+}
+.bake{
+    display: block;
+    justify-self: center;
+}
+#bakeimg{
+    display: block;
+    justify-self: left;
+    margin-right: -200px;
+    margin-left: 300px;
+}
+#baking{
+    display: block;
+    justify-self: right;
+    margin-top: 80px;
+    margin-bottom: -200px;
+    padding: 20px;
+    margin-right: 150px;
+    width:600px;
+}
+.organizer{
+    display: grid;
+    grid-column: repaet(3, 1fr);
+    
+}
+#cookie1{
+    grid-column: 1/2;
+    max-width: 230px;
+    height: 300px;
+    display: block;
+    justify-self: center;
+    border-radius: 20px;
+}
+
+
+
+#cookie2{
+    grid-column: 2/3;
+    max-width: 300px;
+    max-height: 300px;
+    display: block;
+    justify-self: center;
+    border-radius: 20px;
+}
+
+
+
+#cookie3{
+    grid-column: 3/4;
+    max-width: 300px;
+    max-height: 300px;
+    display: block;
+    justify-self: center;
+    border-radius: 20px;
+}
+
+
+
+#homepglogo{
+    display: block;
+    justify-self: left;
+    height: 400px;
+    margin-left: 150px;
+}
+.bakebutton{
+    display: block;
+    justify-self: right;
+    margin-top: -200px;
+    padding: 20px;
+    background-color: #D86645;
+    font-size: xx-large;
+    font-family: "Space Grotesk", sans-serif;
+    margin-right: 200px;
+    border-radius: 20px;
+    padding-left: 80px;
+    padding-right: 80px;
+    
+}
+footer{
+    margin-top: 200px;
+    padding: 20px;
+    background-color: #7D9A86;
+    font-size: large;
+    font-family: "Inter", sans-serif;
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+}
+#homeflink{
+    margin-top: 50px;
+    grid-column: 3/4;
+}
+#aboutflink{
+    margin-top: 50px;
+    grid-column: 4/5;
+}
+#fblink{
+    height: 50px;
+    width: 50px;
+    grid-column: 5/6;
+    margin-top: 30px;
+}
+#iglink{
+    height: 50px;
+    width: 50px;
+    grid-column: 6/7;
+    margin-top: 30px;
+}
+#twlink{
+    height: 50px;
+    width: 50px;
+    grid-column: 7/8;
+    margin-top: 30px;
+}
+a{
+    text-decoration: none;
+    color: #17212B;
+}
+a :hover{
+    text-decoration: underline;
+    color: #17212B;
+}
+
+
+.cook{
+    grid-row: 2/3;
+}
+
+#contact{
+    margin: 30px;
+    margin-top: 80px;
+    background-color: #D86645;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 40px;
+}
+
+#contactTitle{
+    display: block;
+    justify-self: center;
+}
+
+#mail{
+    width: 100px;
+    height: 100px;
+    grid-column: 1/2;
+}
+#linkedin{
+    width: 100px;
+    height: 100px;
+    grid-column: 3/3;
+}
+.holder{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    
+}
+.instruct{
+    display: block;
+    white-space: wrap;
+    overflow: scroll;
+    text-overflow: ellipsis;
+    height: 400px;
+    width: 600px;
+    background-color: #FFFAF2;
+    margin-right: 20px;
+    text-align:left;
+    border: solid 20px #FFFAF2;
+    border-radius: 20px;
+    margin-left: 20px;
+}
+
+.recipesection{
+    background-color: #D86645;
+    width: 1300px;
+    height: 500px;
+    display: block;
+    justify-self: center;
+    margin: 20px;
+    border-radius: 20px;
+    padding: 60px;
+    margin: 80px;
+}
+
+.chococookies{
+    width: 200px;
+    height: 200px;
+    border-radius: 20px;
+    display: block;
+    justify-self: center;
+}
+.cookieTitle{
+    text-align: center;
+    display: block;
+    justify-self: center;
+}
+.ingredients1{
+    z-index: 2;
+    grid-column: 1/3;
+    width: 600px;
+    margin-top: -280px;
+    padding: 20px;
+}
+
+/* This is a comment because why does it look good on live server but not github?????? */
